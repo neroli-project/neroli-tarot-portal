@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon de Neroli（ネロリの小部屋）- 初めての方へ</title>
+    <style>
+        /* 全体のリセットと背景設定 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            background-color: #2b1d16; /* 深みのある焦げ茶（温かみと高級感） */
+            color: #f7ede2; /* 読みやすい温かみのある白 */
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* メインコンテナ */
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background: linear-gradient(135deg, #3d2a1f 0%, #2b1d16 100%);
+            border: 2px solid #d4af37; /* ゴールドの細い枠線 */
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        /* サロン名・ロゴ */
+        .logo-text {
+            font-size: 24px;
+            font-weight: bold;
+            color: #e67e22; /* 鮮やかなオレンジ */
+            text-shadow: 0 0 10px rgba(230, 126, 34, 0.3), 0 0 20px rgba(212, 175, 55, 0.3);
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            font-family: 'Georgia', serif;
+        }
+        .sub-logo {
+            font-size: 14px;
+            color: #d4af37; /* ゴールド */
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        /* メイン画像 */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #d4af37; /* ゴールドの輪 */
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+            margin-bottom: 25px;
+        }
+
+        /* 紹介文セクション */
+        .introduction {
+            font-size: 15px;
+            margin-bottom: 25px;
+            text-align: left;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #e67e22; /* オレンジのアクセント線 */
+        }
+        .introduction p {
+            margin-bottom: 10px;
+        }
+        .introduction p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* タグ（活動内容）セクション */
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 30px;
+        }
+        .tag {
+            background-color: rgba(212, 175, 55, 0.15);
+            color: #d4af37;
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* リンクボタンセクション */
+        .links-title {
+            font-size: 16px;
+            color: #d4af37;
+            margin-bottom: 15px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .link-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .link-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+
+        /* 各ボタンの色分け（オレンジ・ゴールドの世界観に馴染むグラデーション） */
+        .btn-line {
+            background: linear-gradient(45deg, #06c755, #05b34c); /* LINE公式カラー */
+            color: #fff;
+        }
+        .btn-note {
+            background: linear-gradient(45deg, #41c9b4, #2eb29f); /* noteイメージ */
+            color: #fff;
+        }
+        .btn-instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); /* インスタグラデ */
+            color: #fff;
+        }
+        .btn-threads {
+            background: linear-gradient(45deg, #111111, #333333);
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .btn-base {
+            background: linear-gradient(45deg, #d4af37, #aa841b); /* ゴールド */
+            color: #2b1d16;
+        }
+        .btn-disabled {
+            background: #444;
+            color: #888;
+            cursor: not-allowed;
+            pointer-events: none;
+            box-shadow: none;
+        }
+
+        /* ボタンのサブテキスト */
+        .btn-subtext {
+            font-size: 11px;
+            font-weight: normal;
+            display: block;
+            opacity: 0.9;
+            margin-top: 2px;
+        }
+
+        /* フッター */
+        .footer {
+            font-size: 11px;
+            color: rgba(247, 237, 226, 0.4);
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-text">Salon de Neroli</div>
+        <div class="sub-logo">ネロリの小部屋</div>
+
+        <img src="neroli.png" alt="ネロリの小部屋" class="profile-img">
+
+        <div class="introduction">
+            <p>鳥取市でアロマと占星術・タロット占いのサロンをしています。</p>
+            <p>各種イベント、ワークショップ、占いの依頼など「ネロリの小部屋」公式LINEよりお気軽にご相談ください☆</p>
+        </div>
+
+        <div class="tags-container">
+            <span class="tag">JAA認定校</span>
+            <span class="tag">アロマワークショップ</span>
+            <span class="tag">トリートメント</span>
+            <span class="tag">出張アロマトリートメント</span>
+            <span class="tag">アロマミニ講座</span>
+            <span class="tag">タロット占い</span>
+            <span class="tag">占星術</span>
+        </div>
+
+        <div class="links-title">🔮 OFFICIAL LINKS 🔮</div>
+
+        <a href="https://lin.ee/9YHWCgd" class="link-button btn-line" target="_blank" rel="noopener noreferrer">
+            <div>
+                公式LINEアカウント
+                <span class="btn-subtext">お問い合わせ・占いのご依頼はこちら☆</span>
+            </div>
+        </a>
+
+        <a href="https://note.com/nerolinokobeya" class="link-button btn-note" target="_blank" rel="noopener noreferrer">
+            <div>
+                note（魔法の教科書）
+                <span class="btn-subtext">タロット講座公開中！アストロダイス＆占星術も公開予定</span>
+            </div>
+        </a>
+
+        <a href="https://www.instagram.com/nerolinokobeya?igsh=ZGZldzBhaXJsdjRz&utm_source=qr" class="link-button btn-instagram" target="_blank" rel="noopener noreferrer">
+            <div>
+                Instagram
+                <span class="btn-subtext">日々のサロンの様子やアロマの知恵をお届け</span>
+            </div>
+        </a>
+
+        <a href="https://www.threads.com/@nerolinokobeya?igshid=NTc4MTIwNjQ2YQ==" class="link-button btn-threads" target="_blank" rel="noopener noreferrer">
+            <div>
+                Threads
+                <span class="btn-subtext">ネロリの日常とつぶやき</span>
+            </div>
+        </a>
+
+        <a href="#" class="link-button btn-base btn-disabled">
+            <div>
+                ONLINE SHOP (BASE)
+                <span class="btn-subtext">🛒 只今ショップ準備中です、お楽しみに！</span>
+            </div>
+        </a>
+
+        <div class="footer">
+            &copy; Salon de Neroli All Rights Reserved.
+        </div>
+    </div>
+
+</body>
+</html>
